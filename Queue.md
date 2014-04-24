@@ -35,8 +35,8 @@ queue.enqueue(2); //queue contains (from the head) 4, 2
 This method enqueue the items at the head of the queue. The items could be whatever you want.
 ```JavaScript
 var queue = new Queue();
-queue.multiEnqueue(4, 2); //queue contains (from the head) 4, 2
-queue.multiEnqueue(5, 6); //queue contains (from the head) 4, 2, 5, 6
+queue.multiEnqueue([4, 2]); //queue contains (from the head) 4, 2
+queue.multiEnqueue([5, 6]); //queue contains (from the head) 4, 2, 5, 6
 ```
 #### Complexity: _O_(n)
 
@@ -142,7 +142,7 @@ This method returns the length of the queue so the number of items stored.
 ```JavaScript
 var queue = new Queue();
 queue.getLength() //0 - the queue is empty
-queue.multiEnqueue(6, 8, 4, 2);
+queue.multiEnqueue([6, 8, 4, 2]);
 queue.getLength(); //4
 ```
 #### Complexity: _O_(1)
@@ -152,7 +152,7 @@ This method checks if the queue is empty or not.
 ```JavaScript
 var queue = new Queue();
 queue.isEmpty() //true
-queue.multiEnqueue(6, 8, 4, 2);
+queue.multiEnqueue([6, 8, 4, 2]);
 queue.isEmpty(); //false
 ```
 #### Complexity: _O_(1)

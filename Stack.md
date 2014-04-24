@@ -46,7 +46,8 @@ This method pops the item at the top of the stack. The item is returned.
 var stack = new Stack(4, 2); //stack contains (from the top) 2, 4
 stack.pop(); //2 and stack contains 4
 ```
-#### Complexity: _O_(1)
+#### Complexity: _O_(n)
+In this case the method require to restore indexes of the array that mantains the items of the stack.
 
 ### multiPop(times)
 This method pops the first times items at the top of the stack. The items are returned as an array.

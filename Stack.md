@@ -10,7 +10,7 @@ var stackB = new Stack(0, 1, 2, 3); //the stack contains (from the top) 3, 2, 1,
 ## Methods
 
 ### getIterator()
-This method returns an iterator for scanning the stack. The iterator is useful in order to get a full decoupling in your classes. This avoid, to the class that use the iterator, to know what type of data structure store the data.
+This method returns an iterator for scanning the stack. The iterator is useful in order to get a full decoupling in your classes. This avoid, to the class that uses the iterator, to know what type of data structure stores the data.
 ```JavaScript
 var stack = new Stack();
 var it = stack.getIterator();
@@ -20,3 +20,11 @@ for(it.first(); !it.isDone(); it.next()) {
 }
 ```
 The iterator starts from the top of the stack.
+
+### push(item)
+This method pushes the item at the top of the stack. The item could be whatever you want.
+```JavaScript
+var stack = new Stack();
+stack.push(4); //stack contains (from the top) 4
+stack.push(2); //stack contains (from the top) 2 4
+```

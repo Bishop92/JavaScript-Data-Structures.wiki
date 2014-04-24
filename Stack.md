@@ -2,13 +2,18 @@
 
 _<p align="right">Wikipedia</p>_
 
+To create a stack you could use
+
 ## Methods
 
 ### getIterator()
 This method returns an iterator for scanning the stack. The iterator is useful in order to get a full decoupling in your classes. This avoid, to the class that use the iterator, to know what type of data structure store the data.
-`
+`JavaScript
 var stack = new Stack();
 var it = stack.getIterator();
-for(it.first(); !it.isDone(); it.next())
+for(it.first(); !it.isDone(); it.next()) {
+var item = it.getItem();
 //do something
+}
 `
+The iterator starts from the top of the stack.

@@ -169,6 +169,7 @@ var callback = function(item) { //this function checks if itemA is in the same h
   return item === itemA;
 };
 stack.filter(callback); //[itemC, itemB, itemA]
+```
 #### Complexity: _O_(n)
 
 ### indexOf(item, callback)

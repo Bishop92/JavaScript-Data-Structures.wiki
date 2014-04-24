@@ -12,7 +12,7 @@ var queueB = new Queue(0, 1, 2, 3); //queueB contains (from the head) 0, 1, 2, 3
 ### getIterator()
 This method returns an iterator for scanning the queue. The iterator is useful in order to get a full decoupling in your classes. This avoid, to the class that uses the iterator, to know what type of data structure stores the data.
 ```JavaScript
-var queue= new Queue();
+var queue = new Queue();
 var it = queue.getIterator();
 for(it.first(); !it.isDone(); it.next()) {
   var item = it.getItem();
@@ -77,7 +77,7 @@ queue.remove(1); //queue contains (from the head) 6, 7
 ### clear()
 This method empty the queue.
 ```JavaScript
-var queue= new Queue(6, 8, 4, 2);
+var queue = new Queue(6, 8, 4, 2);
 queue.clear(); //the queue is empty
 ```
 #### Complexity: _O_(1)

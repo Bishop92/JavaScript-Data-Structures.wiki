@@ -269,4 +269,4 @@ var clone = stack.cloneDistinct(); //clone contains (from the top) 6, 2, 4, 8
 ```
 #### Complexity: _O_(n·m)
 m: the number of distinct elements stored in the stack.
-The time required depends strongly from the number of items duplicated. If the number of items duplicated is very high, then m tend to be near 1 (when the stack contains only one distinct item) so complexity will be _O_(n). If the number of items duplicated is very low, then m tend to be near n (when the stack doesn't contain any duplicated items) so compleity will be _O_(n<sup>2</sup>).
+The time required depends strongly from the number of items duplicated. If the number of items duplicated is very high, then m tend to be near 1 (when the stack contains only one distinct item) so complexity will be _O_(n). If the number of items duplicated is very low, then m tend to be near n (when the stack doesn't contain any duplicated items) so complexity will be _O_(n<sup>2</sup>).

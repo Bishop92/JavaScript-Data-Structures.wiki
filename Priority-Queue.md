@@ -269,7 +269,7 @@ var clone = queue.clone(); //clone contains (from the head) 6, 8, 4, 2
 ### cloneDistinct()
 This method returns a clone of the queue containing only one copy of the same item. The items are cloned only if there's a method _cloneDistinct()_ to invoke or at least a method _clone()_, otherwise they will be shared with the old queue. This problem there is not if items are not object.
 ```JavaScript
-var queue = new Queue(2, 8, 4, 6, 8, 4, 2, 6);PriorityQueue();
+var queue = new PriorityQueue();
 queue.enqueue(6, 2);
 queue.enqueue(5, 8);
 queue.enqueue(4, 4);

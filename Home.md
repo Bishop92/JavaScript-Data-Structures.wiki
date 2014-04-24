@@ -5,7 +5,7 @@ Here will be explained what you can do with this library!
 Follow a link in order to get more information for the selected data structure:
 
 * [Stack](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Stack)
-* Queue
+* [Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Queue)
 * Priority Queue
 * Circular Buffer
 * Hash Table

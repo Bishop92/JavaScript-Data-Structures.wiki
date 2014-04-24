@@ -5,4 +5,10 @@ _<p align="right">Wikipedia</p>_
 ## Methods
 
 ### getIterator()
-This method returns an iterator for scanning the stack.
+This method returns an iterator for scanning the stack. The iterator is useful in order to get a full decoupling in your classes. This avoid, to the class that use the iterator, to know what type of data structure store the data.
+`
+var stack = new Stack();
+var it = stack.getIterator();
+for(it.first(); !it.isDone(); it.next())
+//do something
+`

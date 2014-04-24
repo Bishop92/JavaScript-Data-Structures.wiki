@@ -61,7 +61,7 @@ var table= new HashTable(100);
 table.insert(0, "John");
 table.insert(1, "Jenny");
 table.insert(0, "John's father");
-table.search(0); //["John", "John's father"] 
+table.searchAll(0); //["John", "John's father"] 
 ```
 #### Complexity: _O_(m)
 m: is the number of keys stored divided by the size of the table.

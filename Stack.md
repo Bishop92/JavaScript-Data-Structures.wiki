@@ -3,8 +3,8 @@
 _<p align="right">Wikipedia</p>_
 
 ```JavaScript
-var stackA = new Stack(); //the stack is empty
-var stackB = new Stack(0, 1, 2, 3); //the stack contains (from the top) 3, 2, 1, 0
+var stackA = new Stack(); //an empty stack
+var stackB = new Stack(0, 1, 2, 3); //stackB contains (from the top) 3, 2, 1, 0
 ```
 
 ## Methods

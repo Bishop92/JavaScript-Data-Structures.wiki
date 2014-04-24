@@ -4,5 +4,5 @@ _<p align="right">Wikipedia</p>_
 
 ## Methods
 
-###getIterator()
+### getIterator()
 This method returns an iterator for scanning the stack.

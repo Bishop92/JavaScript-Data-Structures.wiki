@@ -265,7 +265,7 @@ var clone = stack.clone(); //clone contains (from the top) 2, 4, 8, 6
 This method returns a clone of the stack containing only one copy of the same item. The items are cloned only if there's a method _cloneDistinct()_ to invoke or at least a method _clone()_, otherwise they will be shared with the old stack. This problem there is not if items are not object.
 ```JavaScript
 var stack = new Stack(2, 8, 4, 6, 8, 4, 2, 6);
-var clone = stack.cloneDistinct(); //clone contains (from the top) 6, 2, 4, 8, 6
+var clone = stack.cloneDistinct(); //clone contains (from the top) 6, 2, 4, 8
 ```
 #### Complexity: _O_(n·m)
 m: the number of distinct elements stored in the stack.

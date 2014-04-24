@@ -8,7 +8,7 @@ Follow a link in order to get more information for the selected data structure:
 * [Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Queue)
 * [Priority Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Priority%20Queue)
 * [Circular Buffer](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Circular%20Buffer)
-* Hash Table
+* [Hash Table](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Hash%20Table)
 * Linked List
 * Double Linked List
 * Binary search tree

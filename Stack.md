@@ -2,7 +2,10 @@
 
 _<p align="right">Wikipedia</p>_
 
-To create a stack you could use
+```JavaScript
+var stackA = new Stack(); //the stack is empty
+var stackB = new Stack(0, 1, 2, 3); //the stack contains (from the top) 3, 2, 1, 0
+```
 
 ## Methods
 
@@ -12,8 +15,8 @@ This method returns an iterator for scanning the stack. The iterator is useful i
 var stack = new Stack();
 var it = stack.getIterator();
 for(it.first(); !it.isDone(); it.next()) {
-var item = it.getItem();
-//do something
+  var item = it.getItem();
+  //do something
 }
 ```
 The iterator starts from the top of the stack.

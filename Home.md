@@ -7,7 +7,7 @@ Follow a link in order to get more information for the selected data structure:
 * [Stack](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Stack)
 * [Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Queue)
 * [Priority Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Priority%20Queue)
-* Circular Buffer
+* [Circular Buffer](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Circular%20Buffer)
 * Hash Table
 * Linked List
 * Double Linked List

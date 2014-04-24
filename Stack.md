@@ -20,7 +20,7 @@ for(it.first(); !it.isDone(); it.next()) {
 }
 ```
 The iterator starts from the top of the stack.
-#### Complexity: O(1)
+#### Complexity: _O(1)_
 
 ### push(item)
 This method pushes the item at the top of the stack. The item could be whatever you want.
@@ -29,7 +29,7 @@ var stack = new Stack();
 stack.push(4); //stack contains (from the top) 4
 stack.push(2); //stack contains (from the top) 2, 4
 ```
-#### Complexity: O(1)
+#### Complexity: _O(1)_
 
 ### multiPush(items)
 This method pushes the items at the top of the stack. The items could be whatever you want.
@@ -38,13 +38,22 @@ var stack = new Stack();
 stack.multiPush(4, 2); //stack contains (from the top) 2, 4
 stack.multiPush(5, 6); //stack contains (from the top) 6, 5, 2, 4
 ```
-#### Complexity: O(n)
+#### Complexity: _O(n)_
 
 ### pop()
-This method pop the item at the top of the stack. The item will be returned.
+This method pops the item at the top of the stack. The item is returned.
 ```JavaScript
 var stack = new Stack();
 stack.multiPush(4, 2); //stack contains (from the top) 2, 4
-stack.multiPush(5, 6); //stack contains (from the top) 6, 5, 2, 4
+stack.pop(); //2
 ```
-#### Complexity: O(1)
+#### Complexity: _O(1)_
+
+### multiPop(times)
+This method pops the first times items at the top of the stack. The items are returned as an array.
+```JavaScript
+var stack = new Stack();
+stack.multiPush(6, 8, 4, 2); //stack contains (from the top) 6, 8, 2, 4
+stack.multiPop(2); //[6, 8]
+```
+#### Complexity: _O(n)_

@@ -5,7 +5,7 @@
 _<p align="right">Wikipedia</p>_
 
 ```JavaScript
-var queueA = new PriorityQueue(); //an empty priority queue
+var queue = new PriorityQueue(); //an empty priority queue
 ```
 
 ## Methods

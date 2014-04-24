@@ -1,0 +1,20 @@
+Welcome to the JavaScript-Data-Structures wiki!
+
+Here will be explained what you can do with this library!
+
+Follow a link in order to get more information for the selected data structure:
+
+* Stack
+* Queue
+* Priority Queue
+* Circular Buffer
+* Hash Table
+* Linked List
+* Double Linked List
+* Binary search tree
+* Red-Black Tree
+* Red-Black Tree List
+* B-Tree
+* Set
+
+If you would read the JSDoc follow this [link](https://rawgit.com/Bishop92/JavaScript-Data-Structures/master/doc/index.html).

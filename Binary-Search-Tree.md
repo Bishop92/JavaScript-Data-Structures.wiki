@@ -39,7 +39,7 @@ tree.insert(1, 2); //tree contains 8, 2
 tree.search(0); //8
 tree.search(0, tree.maximum()); //undefined
 ```
-#### Complexity: _O_(log_n_)
+#### Complexity: _O_(log _n_)
 
 ### minimum(node)
 This method returns the node relatives to the minimum key of the tree.

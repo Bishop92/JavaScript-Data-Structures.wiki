@@ -42,15 +42,26 @@ tree.search(0, tree.maximum()); //undefined
 #### Complexity: _O_(log _n_)
 
 ### minimum(node)
-This method returns the node relatives to the minimum key of the tree.
+This method returns the node relatives to the minimum key of the tree. The parameter node is optional, but it's necessary if you desire the minimum key of the tree represented by the node as root.
 ```JavaScript
 var tree = new BSTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.minimum(); //8
-tree.search(0, tree.maximum()); //undefined
+tree.minimum(tree.maximum()); //2
 ```
-#### Complexity: _O_(1)
+#### Complexity: _O_(log _n_)
+
+### maximum(node)
+This method returns the node relatives to the maximum key of the tree. The parameter node is optional, but it's necessary if you desire the maximum key of the tree represented by the node as root.
+```JavaScript
+var tree = new BSTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.maximum(); //2
+tree.maximum(tree.minimum()); //8
+```
+#### Complexity: _O_(log _n_)
 
 ### popBack()
 This method remove the item at the tail of the list. The item is returned.

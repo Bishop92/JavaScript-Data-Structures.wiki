@@ -34,14 +34,36 @@ tree.insert(1, 2); //tree contains 8, 2
 ```
 #### Complexity: _O_(log _n_)
 
-### search(key, node)
-This method search the item relatives to the key in the tree. The search could start from a desired node of the tree but this parameter could be omitted. The search returns undefined if the key there isn't in the tree.
+### search(key, node, callback)
+This method search the item relatives to the key in the tree that satisfy the condition represented by the callback function. The search could start from a desired node of the tree but this parameter could be omitted. The search returns undefined if the key there isn't in the tree.
 ```JavaScript
-var tree = new BSTree();
+var tree = new RBTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.search(0); //8
 tree.search(0, tree.maximum()); //undefined
+```
+If you desire a more complex research of an item you need to pass also the callback parameter. The callback must accept the node the iteration is working on.
+```JavaScript
+var tree = new RBTree();
+var callback = function(node) { //this function checks if there is a number lower than 5.
+  return node.item < 5;
+};
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.search(1, null, callback); //2
+```
+In this example we deal with more complex items.
+```JavaScript
+var itemA = {parent: null; key: 0};
+var itemB = {parent: itemA; key: 1};
+var tree = new RBTree();
+tree.insert(0, itemA);
+tree.insert(1, itemB);
+var callback = function(item) { //this function checks if there is an item whose parent is itemA 
+  return item.parent === itemA;
+};
+tree.contains(1, null, callback); //itemA
 ```
 #### Complexity: _O_(log _n_)
 

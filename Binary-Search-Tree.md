@@ -28,7 +28,7 @@ var tree = new BSTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 ```
-#### Complexity: _O_(1)
+#### Complexity: _O_(log _n_)
 
 ### search(key, node)
 This method search the item relatives to the key in the tree. The search could start from a desired node of the tree but this parameter could be omitted. The search returns undefined if the key there isn't in the tree.

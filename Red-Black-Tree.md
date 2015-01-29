@@ -70,7 +70,7 @@ tree.contains(1, null, callback); //itemA
 ### minimum(node)
 This method returns the node relatives to the minimum key of the tree. The parameter node is optional, but it's necessary if you desire the minimum key of the tree represented by the node as root.
 ```JavaScript
-var tree = new BSTree();
+var tree = new RBTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.minimum(); //8
@@ -81,7 +81,7 @@ tree.minimum(tree.maximum()); //2
 ### maximum(node)
 This method returns the node relatives to the maximum key of the tree. The parameter node is optional, but it's necessary if you desire the maximum key of the tree represented by the node as root.
 ```JavaScript
-var tree = new BSTree();
+var tree = new RBTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.maximum(); //2
@@ -92,7 +92,7 @@ tree.maximum(tree.minimum()); //8
 ### successor(node)
 This method returns the node that's the successor in the tree. If the node correspond with the maximum, null will be returned.
 ```JavaScript
-var tree = new BSTree();
+var tree = new RBTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.successor(tree.minimum()); //2
@@ -103,7 +103,7 @@ tree.successor(tree.maximum()); //null
 ### predecessor(node)
 This method returns the node that's the predecessor in the tree. If the node correspond with the minimum, null will be returned.
 ```JavaScript
-var tree = new BSTree();
+var tree = new RBTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.successor(tree.maximum()); //8
@@ -114,7 +114,7 @@ tree.successor(tree.minimum()); //null
 ### deleteNode(node)
 This method delete the node from the tree.
 ```JavaScript
-var tree = new BSTree();
+var tree = new RBTree();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.deleteNode(tree.maximum()); //tree contains 2

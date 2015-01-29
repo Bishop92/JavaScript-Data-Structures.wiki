@@ -192,3 +192,19 @@ tree.insert(2, 7); //tree contains 8, 2, 7
 var clone = tree.clone(); // clone contains 8, 2, 7
 ```
 #### Complexity: _O_(n)
+
+### cloneDistinct()
+This method returns a clone of the treecontaining only one copy of the same node. The items of the nodes are cloned only if there's a method _cloneDistinct()_ to invoke or at least a method _clone()_, otherwise they will be shared with the old list. This problem there is not if items are not object.
+```JavaScript
+var list = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(1, 2); //tree contains 8, 2, 2
+tree.insert(2, 7); //tree contains 8, 2, 2, 7
+tree.insert(3, 7); //tree contains 8, 2, 2, 7, 7
+tree.insert(3, 9); //tree contains 8, 2, 2, 7, 7, 9
+var clone = tree.cloneDistinct(); //clone contains 8, 2, 7, 7, 9
+```
+#### Complexity: _O_(n·m)
+m: the number of distinct elements stored in the list.
+The time required depends strongly from the number of nodes duplicated. If the number of nodes duplicated is very high, then m tend to be near 1 (when the list contains only one distinct node) so complexity will be _O_(n). If the number of nodes duplicated is very low, then m tend to be near n (when the list doesn't contain any duplicated nodes ) so complexity will be _O_(n<sup>2</sup>).

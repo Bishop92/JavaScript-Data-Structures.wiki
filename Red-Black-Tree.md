@@ -156,3 +156,17 @@ var callback = function(node) { //this function checks if there is an item whose
 tree .contains(null, null, callback); //true
 ```
 #### Complexity: _O_(log _n_)
+
+### fullContains(callback)
+This method checks if the tree contains a node that satisfies the callback. The search avoid to check the key of the node so the search is made in the entire tree. This affect the performance because the search doesn't reach directly the node. The callback must accept the node the iteration is working on.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+var callback = function(node) { //this function checks if there is a node with a item whose value is lower than 5.
+  return node.item === 2;
+};
+tree.fullContains(callback); //true
+```
+#### Complexity: _O_(n)

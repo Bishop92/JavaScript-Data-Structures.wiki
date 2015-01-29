@@ -207,4 +207,4 @@ var clone = tree.cloneDistinct(); //clone contains 8, 2, 7, 7, 9
 ```
 #### Complexity: _O_(n·m)
 m: the number of distinct elements stored in the list.
-The time required depends strongly from the number of nodes duplicated. If the number of nodes duplicated is very high, then m tend to be near 1 (when the list contains only one distinct node) so complexity will be _O_(n). If the number of nodes duplicated is very low, then m tend to be near n (when the list doesn't contain any duplicated nodes ) so complexity will be _O_(n<sup>2</sup>).
+The time required depends strongly from the number of nodes duplicated. If the number of nodes duplicated is very high, then m tend to be near log _n_ (when the list contains only one distinct node) so complexity will be _O_(n·log _n_). If the number of nodes duplicated is very low, then m tend to be near n (when the tree doesn't contain any duplicated nodes) so complexity will be _O_(n<sup>2</sup>).

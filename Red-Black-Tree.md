@@ -120,3 +120,39 @@ tree.insert(1, 2); //tree contains 8, 2
 tree.deleteNode(tree.maximum()); //tree contains 2
 ```
 #### Complexity: _O_(log _n_)
+
+### contains(key, node, callback)
+This method checks if the tree contains a node whose key satisfies the condition represented by the callback function. The callback could be omitted. In this case the method checks if the node key is simply equal to the key parameter. The search starts from the root if the node parameter is not specified. Otherwise could be useful to pass a node for check if the tree contains the node in a specific branch.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+tree.contains(2); //true
+tree.contains(5); //false
+tree.contains(2, tree.maximum()); // false
+```
+If you desire a more complex research of a node you need to pass also the callback parameter. The callback must accept the node the iteration is working on. In that case the key parameter could be omitted because it won't be used to evaluate the condition.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+var callback = function(node) { //this function checks if there is a node with a item whose value is lower than 5.
+  return node.item < 5;
+};
+tree.contains(null, null, callback); //true
+```
+In this example we deal with more complex items.
+```JavaScript
+var itemA = {parent: null; key: 0};
+var itemB = {parent: itemA; key: 1};
+var tree = new RBTree();
+tree.insert(0, itemA); //tree contains itemA
+tree.insert(1, itemB); //tree contains itemA, itemB
+var callback = function(node) { //this function checks if there is an item whose parent is itemA 
+  return node.item.parent === itemA;
+};
+tree .contains(null, null, callback); //true
+```
+#### Complexity: _O_(log _n_)

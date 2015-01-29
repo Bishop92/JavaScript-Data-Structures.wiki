@@ -170,3 +170,25 @@ var callback = function(node) { //this function checks if there is a node with a
 tree.fullContains(callback); //true
 ```
 #### Complexity: _O_(n)
+
+### getSize()
+This method returns the size of the tree so the number of nodes stored.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+tree.getSize(); //3
+```
+#### Complexity: _O_(1)
+
+### clone()
+This method returns a clone of the tree. The items inside the node are cloned only if there's a method _clone()_ to invoke, otherwise they will be shared with the old list. This problem there is not if items are not object.
+```JavaScript
+var list = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+var clone = tree.clone(); // clone contains 8, 2, 7
+```
+#### Complexity: _O_(n)

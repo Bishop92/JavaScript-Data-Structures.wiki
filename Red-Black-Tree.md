@@ -119,4 +119,4 @@ tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.deleteNode(tree.maximum()); //tree contains 2
 ```
-#### Complexity: _O_(log_n_)
+#### Complexity: _O_(log _n_)

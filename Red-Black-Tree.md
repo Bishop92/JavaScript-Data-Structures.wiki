@@ -299,3 +299,82 @@ var callback = function(item) { //this function checks if itemA is in the same h
 tree.filter(callback); //[itemC, itemB, itemA]
 ```
 #### Complexity: _O_(n)
+
+### indexOf(item, callback)
+This method returns the first position of the item of the node that satisfy the condition represented by the callback function. The callback could be omitted. In this case the method returns the first position where the item is stored. If nothing has been found, the method returns -1.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+list.indexOf(2); //1
+list.indexOf(9); //-1
+```
+If you desire a more complex research of an item you need to pass also the callback parameter. The callback must accept the item of the node the iteration is working on. In that case the item parameter could be omitted because it won't be used to evaluate the condition.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+var callback = function(item) { //this function checks if there is a number lower than 5.
+  return item < 5;
+};
+tree.indexOf(null, callback); //1
+```
+In this example we deal with more complex items.
+```JavaScript
+var itemA = {parent: null; key: 0};
+var itemB = {parent: itemA; key: 1};
+var tree = new RBTree();
+tree.insert(0, itemA); //tree contains itemA
+tree.insert(1, itemB); //tree contains itemA, itemB
+var callback = function(item) { //this function checks if there is an item whose parent is itemA 
+  return item.parent === itemA;
+};
+list.indexOf(null, callback); //1
+```
+#### Complexity: _O_(n)
+
+### lastIndexOf(item, callback)
+This method returns the last position of the item of the node that satisfy the condition represented by the callback function. The callback could be omitted. In this case the method returns the last position where the item is stored. If nothing has been found, the method returns -1.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+tree.insert(3, 2); //tree contains 8, 2, 7, 2
+tree.insert(4, 8); //tree contains 8, 2, 7, 2, 8
+tree.insert(5, 6); //tree contains 8, 2, 7, 2, 8, 6
+tree.insert(6, 2); //tree contains 8, 2, 7, 2, 8, 6, 2
+list.lastIndexOf(2); //6
+list.lastIndexOf(5); //-1
+```
+If you desire a more complex research of an item you need to pass also the callback parameter. The callback must accept the item of the node the iteration is working on. In that case the item parameter could be omitted because it won't be used to evaluate the condition.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+tree.insert(3, 2); //tree contains 8, 2, 7, 2
+tree.insert(4, 8); //tree contains 8, 2, 7, 2, 8
+tree.insert(5, 6); //tree contains 8, 2, 7, 2, 8, 6
+tree.insert(6, 2); //tree contains 8, 2, 7, 2, 8, 6, 2
+var callback = function(item) { //this function checks if there is a number greater than 7.
+  return item > 7;
+};
+tree.lastIndexOf(null, callback); //4
+```
+In this example we deal with more complex items.
+```JavaScript
+var itemA = {parent: null; key: 0};
+var itemB = {parent: itemA; key: 1};
+var tree = new RBTree();
+tree.insert(0, itemA); //tree contains itemA
+tree.insert(1, itemB); //tree contains itemA, itemB
+tree.insert(2, itemB); //tree contains itemA, itemB, itemB
+var callback = function(item) { //this function checks if there is an item whose parent is itemA 
+  return item.parent === itemA;
+};
+list.lastIndexOf(null, callback); //2
+```
+#### Complexity: _O_(n)

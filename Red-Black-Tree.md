@@ -212,7 +212,33 @@ The time required depends strongly from the number of nodes duplicated. If the n
 ### toArray()
 This method returns an array that contains the items of the tree.
 ```JavaScript
-var list = new DoubleLinkedList(6, 8, 4, 2);
-list.toArray(); //[6, 8, 4, 2]
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+tree.toArray(); //[8, 2, 7]
 ```
 #### Complexity: _O_(n)
+
+### clear()
+This method empty the tree.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+tree.clear(); //the tree is empty
+```
+#### Complexity: _O_(1)
+
+### isEmpty()
+This method checks if the tree is empty or not.
+```JavaScript
+var tree = new RBTree();
+tree.isEmpty(); //true
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+tree.isEmpty(); //false
+```
+#### Complexity: _O_(1)

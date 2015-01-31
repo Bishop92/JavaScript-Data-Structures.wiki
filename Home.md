@@ -11,9 +11,9 @@ Follow a link in order to get more information for the selected data structure:
 * [Hash Table](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Hash%20Table)
 * [Linked List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Linked%20List)
 * [Double Linked List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Double%20Linked%20List)
-* [Binary search tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Binary%20search%20tree)
-* Red-Black Tree
-* Red-Black Tree List
+* [Binary search Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Binary%20search%20tree)
+* [Red-Black Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Red-Black-Tree)
+* [Red-Black Tree List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Red-Black-Tree-List)
 * B-Tree
 * [Set](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Set)
 

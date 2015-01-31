@@ -10,7 +10,7 @@ var tree = new RBTreeList(); //an empty tree
 This method returns an iterator for scanning the tree. The iterator is useful in order to get a full decoupling in your classes. This avoid, to the class that uses the iterator, to know what type of data structure stores the data.
 ```JavaScript
 var tree = new RBTreeList();
-var it = list.getIterator();
+var it = tree.getIterator();
 for(it.first(); !it.isDone(); it.next()) {
   var item = it.getItem();
   //do something
@@ -177,9 +177,9 @@ tree.getSize(); //3
 #### Complexity: _O_(1)
 
 ### clone()
-This method returns a clone of the tree. The items inside the node are cloned only if there's a method _clone()_ to invoke, otherwise they will be shared with the old list. This problem there is not if items are not object.
+This method returns a clone of the tree. The items inside the node are cloned only if there's a method _clone()_ to invoke, otherwise they will be shared with the old tree. This problem there is not if items are not object.
 ```JavaScript
-var list = new RBTreeList();
+var tree = new RBTreeList();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.insert(2, 7); //tree contains 8, 2, 7
@@ -188,7 +188,7 @@ var clone = tree.clone(); // clone contains 8, 2, 7
 #### Complexity: _O_(n)
 
 ### cloneDistinct()
-This method returns a clone of the treecontaining only one copy of the same node. The items of the nodes are cloned only if there's a method _cloneDistinct()_ to invoke or at least a method _clone()_, otherwise they will be shared with the old list. This problem there is not if items are not object.
+This method returns a clone of the treecontaining only one copy of the same node. The items of the nodes are cloned only if there's a method _cloneDistinct()_ to invoke or at least a method _clone()_, otherwise they will be shared with the old tree. This problem there is not if items are not object.
 ```JavaScript
 var tree = new RBTreeList();
 tree.insert(0, 8); //tree contains 8
@@ -200,8 +200,8 @@ tree.insert(3, 9); //tree contains 8, 2, 2, 7, 7, 9
 var clone = tree.cloneDistinct(); //clone contains 8, 2, 7, 7, 9
 ```
 #### Complexity: _O_(n·m)
-m: the number of distinct elements stored in the list.
-The time required depends strongly from the number of nodes duplicated. If the number of nodes duplicated is very high, then m tend to be near log _n_ (when the list contains only one distinct node) so complexity will be _O_(n·log _n_). If the number of nodes duplicated is very low, then m tend to be near n (when the tree doesn't contain any duplicated nodes) so complexity will be _O_(n<sup>2</sup>).
+m: the number of distinct elements stored in the tree.
+The time required depends strongly from the number of nodes duplicated. If the number of nodes duplicated is very high, then m tend to be near log _n_ (when the tree contains only one distinct node) so complexity will be _O_(n·log _n_). If the number of nodes duplicated is very low, then m tend to be near n (when the tree doesn't contain any duplicated nodes) so complexity will be _O_(n<sup>2</sup>).
 
 ### toArray()
 This method returns an array that contains the items of the tree.
@@ -247,7 +247,7 @@ tree.insert(2, 7); //tree contains 8, 2, 7
 var callback = function(item) { //this function returns the square for each item
   return item * item;
 };
-tree.execute(callback); //list contains 64, 4, 49
+tree.execute(callback); //tree contains 64, 4, 49
 ```
 In this example we deal with more complex items.
 ```JavaScript
@@ -280,7 +280,7 @@ var itemA = {parent: null, item: 0};
 var itemB = {parent: itemA, item: 1};
 var itemC = {parent: itemB, item: 2};
 var itemD = {parent: null, item: 3};
-var list = new RBTreeList();
+var tree = new RBTreeList();
 tree.insert(0, itemA); //tree contains itemA
 tree.insert(1, itemB); //tree contains itemB
 tree.insert(2, itemC); //tree contains itemC
@@ -301,8 +301,8 @@ var tree = new RBTreeList();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.insert(2, 7); //tree contains 8, 2, 7
-list.indexOf(2); //1
-list.indexOf(9); //-1
+tree.indexOf(2); //1
+tree.indexOf(9); //-1
 ```
 If you desire a more complex research of an item you need to pass also the callback parameter. The callback must accept the item of the node the iteration is working on. In that case the item parameter could be omitted because it won't be used to evaluate the condition.
 ```JavaScript
@@ -325,7 +325,7 @@ tree.insert(1, itemB); //tree contains itemA, itemB
 var callback = function(item) { //this function checks if there is an item whose parent is itemA 
   return item.parent === itemA;
 };
-list.indexOf(null, callback); //1
+tree.indexOf(null, callback); //1
 ```
 #### Complexity: _O_(n)
 
@@ -340,8 +340,8 @@ tree.insert(3, 2); //tree contains 8, 2, 7, 2
 tree.insert(4, 8); //tree contains 8, 2, 7, 2, 8
 tree.insert(5, 6); //tree contains 8, 2, 7, 2, 8, 6
 tree.insert(6, 2); //tree contains 8, 2, 7, 2, 8, 6, 2
-list.lastIndexOf(2); //6
-list.lastIndexOf(5); //-1
+tree.lastIndexOf(2); //6
+tree.lastIndexOf(5); //-1
 ```
 If you desire a more complex research of an item you need to pass also the callback parameter. The callback must accept the item of the node the iteration is working on. In that case the item parameter could be omitted because it won't be used to evaluate the condition.
 ```JavaScript
@@ -369,7 +369,7 @@ tree.insert(2, itemB); //tree contains itemA, itemB, itemB
 var callback = function(item) { //this function checks if there is an item whose parent is itemA 
   return item.parent === itemA;
 };
-list.lastIndexOf(null, callback); //2
+tree.lastIndexOf(null, callback); //2
 ```
 #### Complexity: _O_(n)
 
@@ -425,7 +425,7 @@ var tree = new RBTreeList();
 tree.insert(0, 8); //tree contains 8
 tree.insert(1, 2); //tree contains 8, 2
 tree.insert(2, 7); //tree contains 8, 2, 7
-list.getItem(0); //8
-list.getItem(1); //2
+tree.getItem(0); //8
+tree.getItem(1); //2
 ```
 #### Complexity: _O_(n)

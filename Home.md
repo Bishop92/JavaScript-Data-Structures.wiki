@@ -6,12 +6,12 @@ Follow a link in order to get more information for the selected data structure:
 
 * [Stack](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Stack)
 * [Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Queue)
-* [Priority Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Priority%20Queue)
-* [Circular Buffer](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Circular%20Buffer)
-* [Hash Table](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Hash%20Table)
-* [Linked List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Linked%20List)
-* [Double Linked List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Double%20Linked%20List)
-* [Binary search Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Binary%20search%20tree)
+* [Priority Queue](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Priority-Queue)
+* [Circular Buffer](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Circular-Buffer)
+* [Hash Table](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Hash-Table)
+* [Linked List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Linked-List)
+* [Double Linked List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Double-Linked-List)
+* [Binary search Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Binary-search-tree)
 * [Red-Black Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Red-Black-Tree)
 * [Red-Black Tree List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Red-Black-Tree-List)
 * B-Tree

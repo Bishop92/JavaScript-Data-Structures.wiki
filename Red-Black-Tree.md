@@ -242,3 +242,60 @@ tree.insert(2, 7); //tree contains 8, 2, 7
 tree.isEmpty(); //false
 ```
 #### Complexity: _O_(1)
+
+### execute(callback)
+This method execute the callback function for each node stored in the tree. The callback must accept the item of the node the iteration is working on. The callback must also return a value to assign to the item.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+var callback = function(item) { //this function returns the square for each item
+  return item * item;
+};
+tree.execute(callback); //list contains 64, 4, 49
+```
+In this example we deal with more complex items.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 7); //tree contains 8, 2, 7
+var callback = function(item) { //this function encapsulate each item into an object
+  return {x: item, y: item + 2};
+};
+tree.execute(callback); //tree contains {x: 8, y: 10}, {x: 2, y: 4}, {x: 7, y: 9}
+```
+#### Complexity: _O_(n)
+
+### filter(callback)
+This method returns all the items of the nodes that satisfies the condition represented by the callback. The callback must accept the item the iteration is working on.
+```JavaScript
+var tree = new RBTree();
+tree.insert(0, 8); //tree contains 8
+tree.insert(1, 2); //tree contains 8, 2
+tree.insert(2, 5); //tree contains 8, 2, 5
+var callback = function(item) { //this function checks if the item is lower than 4 or greater than 6
+  return item < 4 || item > 6;
+};
+tree.filter(callback); //[8, 2];
+```
+In this example we deal with more complex items.
+```JavaScript
+var itemA = {parent: null, item: 0};
+var itemB = {parent: itemA, item: 1};
+var itemC = {parent: itemB, item: 2};
+var itemD = {parent: null, item: 3};
+var list = new RBTree();
+tree.insert(0, itemA); //tree contains itemA
+tree.insert(1, itemB); //tree contains itemB
+tree.insert(2, itemC); //tree contains itemC
+tree.insert(3, itemD); //tree contains itemD
+var callback = function(item) { //this function checks if itemA is in the same hierarchy of the item
+  while(item.parent || item === itemA)
+    item = item.parent;
+  return item === itemA;
+};
+tree.filter(callback); //[itemC, itemB, itemA]
+```
+#### Complexity: _O_(n)

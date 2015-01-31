@@ -14,7 +14,7 @@ Follow a link in order to get more information for the selected data structure:
 * [Binary search Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Binary-search-tree)
 * [Red-Black Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Red-Black-Tree)
 * [Red-Black Tree List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Red-Black-Tree-List)
-* B-Tree
+* [B-Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/B-Tree)
 * [Set](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Set)
 
 If you would read the JSDoc follow this [link](https://rawgit.com/Bishop92/JavaScript-Data-Structures/master/doc/index.html).

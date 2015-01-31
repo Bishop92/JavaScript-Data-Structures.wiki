@@ -1,4 +1,4 @@
-> This type of data structure is a normal red black tree but each node has a reference to his successor and predecessor. This change improve the operation for scanning the tree. While searching for a single element is better access from the route in _O_(log _n_) time, search a sequence of elements costs in practice more because predecessor and successor operations cost _O_(log _n_). With this data structure these operations takes _0_(1) time improving the speed of the searches that don't start form the root.
+> This type of data structure is a normal red black tree but each node has a reference to his successor and predecessor. This change improve the operation for scanning the tree. While searching for a single element is better access from the route in _O_(log _n_) time, search a sequence of elements costs in practice more because predecessor and successor operations cost _O_(log _n_). With this data structure these operations takes _O_(1) time improving the speed of the searches that don't start form the root.
 
 ```JavaScript
 var tree = new RBTreeList(); //an empty tree

@@ -8,6 +8,7 @@ _<p align="right">Wikipedia</p>_
 ```JavaScript
 var listA = new DoubleLinkedList(); //an empty list
 var listB = new DoubleLinkedList(0, 1, 2, 3); //listB contains 0, 1, 2, 3
+var listC = new DoubleLinkedList(Range(0, 3)); //listC contains 0, 1, 2, 3 
 ```
 
 ## Methods

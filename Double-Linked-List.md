@@ -363,7 +363,7 @@ list.lastIndexOf(null, callback); //2
 ```
 #### Complexity: _O_(n)
 
-### allIndexedOf(item, callback)
+### allIndexesOf(item, callback)
 This method returns all the positions of the items that satisfy the condition represented by the callback function. The callback could be omitted. In this case the method returns all the positions where the item is stored.
 ```JavaScript
 var list = new DoubleLinkedList(6, 2, 4, 8, 6, 8, 4, 2);

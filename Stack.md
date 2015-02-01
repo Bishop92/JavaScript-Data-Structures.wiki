@@ -5,6 +5,7 @@ _<p align="right">Wikipedia</p>_
 ```JavaScript
 var stackA = new Stack(); //an empty stack
 var stackB = new Stack(0, 1, 2, 3); //stackB contains (from the top) 3, 2, 1, 0
+var stackC = new Stack(Range(0, 3)); //stackC contains (from the top) 3, 2, 1, 0
 ```
 
 ## Methods

@@ -5,6 +5,7 @@ _<p align="right">Wikipedia</p>_
 ```JavaScript
 var queueA = new Queue(); //an empty queue
 var queueB = new Queue(0, 1, 2, 3); //queueB contains (from the head) 0, 1, 2, 3
+var queueC = new Queue(Range(0, 3)); //queueC contains (from the head) 0, 1, 2, 3
 ```
 
 ## Methods

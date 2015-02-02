@@ -16,5 +16,6 @@ Follow a link in order to get more information for the selected data structure:
 * [Red-Black Tree List](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Red-Black-Tree-List)
 * [B-Tree](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/B-Tree)
 * [Set](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Set)
+* [Trie](https://github.com/Bishop92/JavaScript-Data-Structures/wiki/Trie)
 
 If you would read the JSDoc follow this [link](https://rawgit.com/Bishop92/JavaScript-Data-Structures/master/doc/index.html).

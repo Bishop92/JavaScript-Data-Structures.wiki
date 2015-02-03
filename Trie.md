@@ -22,3 +22,28 @@ for(it.first(); !it.isDone(); it.next()) {
 ```
 The iterator starts from the top of the tree.
 #### Complexity: _O_(1)
+
+### insert(string, item)
+This method insert the string and the relative item in the trie. If the path to reach the relative string don't exists then it will be created.
+```JavaScript
+var trie = new Trie();
+trie.insert("Blue", 0); //trie contains {"Blue", 0}
+trie.insert("Boing", 0); //trie contains {"Blue", 0}, {"Boing", 0}
+trie.insert("Abba", 0); //trie contains {"Abba", 0}, {"Blue", 0}, {"Boing", 0}
+```
+#### Complexity: _O_(m) where m is the average length of the strings in the trie.
+
+
+### suggest(string)
+This method suggest the possible endings of the string. It returns the array of strings that conclude the string. It is empty if no ending is found. 
+```JavaScript
+var trie = new Trie();
+trie.insert("Blue"); //trie contains "Blue"
+trie.insert("Boing"); //trie contains "Blue", "Boing"
+trie.insert("Abba"); //trie contains "Abba", "Blue", "Boing"
+trie.suggest("B"); //["Blue", "Boing"]
+trie.suggest("Ab"); //["Abba"]
+trie.suggest("R"); //[]
+trie.suggest(""); //["Abba", "Blue", "Boing"]
+```
+#### Complexity: _O_(m) where m is the number of possible endings of the strings.

@@ -12,7 +12,7 @@ var tree = new BSTree(); //an empty tree
 This method returns an iterator for scanning the tree. The iterator is useful in order to get a full decoupling in your classes. This avoid, to the class that uses the iterator, to know what type of data structure stores the data.
 ```JavaScript
 var tree = new BSTree();
-var it = list.getIterator();
+var it = tree.getIterator();
 for(it.first(); !it.isDone(); it.next()) {
   var item = it.getItem();
   //do something
